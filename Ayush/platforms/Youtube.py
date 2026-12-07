@@ -1,8 +1,3 @@
-"""
-YouTube.py — Compact YouTube platform for AloneMusic
-Original: TheAloneTeam/AloneMusic (GNU v3.0)
-"""
-
 import asyncio
 import json
 import logging
