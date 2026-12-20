@@ -65,7 +65,7 @@ httpx.get = _patched_get
 
 # ── Config ────────────────────────────────────────────────────
 API_URL = os.getenv("API_URL", "https://www.riteshyt.in").rstrip("/")
-API_KEY = os.getenv("API_KEY", "riteshpermanent_46d20e15f9a8a6d9730fe26e")
+API_KEY = os.getenv("API_KEY", "riteshpermanent_9b3992a2dd8664d3e78a5c40")
 
 # ── Dynamic imports with graceful fallbacks ───────────────────
 try:
